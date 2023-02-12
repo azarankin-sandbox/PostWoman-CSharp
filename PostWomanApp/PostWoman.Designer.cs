@@ -236,7 +236,7 @@
             this.lblPostWoman.Name = "lblPostWoman";
             this.lblPostWoman.Size = new System.Drawing.Size(216, 28);
             this.lblPostWoman.TabIndex = 0;
-            this.lblPostWoman.Text = "Zionet - POST Woman";
+            this.lblPostWoman.Text = "POST Woman";
             // 
             // txtMessage
             // 
